@@ -49,21 +49,6 @@
       }
     },
     {
-      "type": "text",
-      "action": "add",
-      "args": {
-        "name": "netflix",
-        "uri": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Netflix/Netflix_IP.txt"
-      }
-    },
-    {
-      "type": "text",
-      "action": "add",
-      "args": {
-        "inputDir": "./data"
-      }
-    },
-    {
       "type": "maxmindGeoLite2ASNCSV",
       "action": "add",
       "args": {
@@ -83,7 +68,7 @@
       "args": {
         "outputDir": "./output",
         "outputName": "geoip.dat",
-        "wantedList": ["private", "cn", "telegram", "netflix", "media"]
+        "wantedList": ["private", "cn", "telegram", "netflix"]
       }
     },
     {
@@ -108,8 +93,7 @@
       "args": {
         "outputDir": "./output",
         "outputName": "Country.mmdb",
-        "sourceMMDBURI": "./output/GeoLite2-Country.mmdb",
-        "wantedList": ["private", "cn", "telegram", "netflix", "media"]
+        "wantedList": ["private", "cn", "telegram", "netflix"]
       }
     },
     {
@@ -118,7 +102,6 @@
       "args": {
         "outputDir": "./output",
         "outputName": "Country-lite.mmdb",
-        "sourceMMDBURI": "./output/GeoLite2-Country.mmdb",
         "wantedList": ["private", "cn", "telegram"]
       }
     },
