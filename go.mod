@@ -3,7 +3,7 @@ module geoip
 go 1.27.4
 
 require (
-	github.com/Loyalsoldier/geoip v0.0.0-20261201004536-d8218ba1f43d
+	github.com/Loyalsoldier/geoip v0.0.0-20261202112636-c2a4a4fb332e
 	github.com/maxmind/mmdbwriter v1.2.0
 	github.com/oschwald/geoip2-golang/v2 v2.5.0
 	github.com/oschwald/maxminddb-golang/v2 v2.9.1
