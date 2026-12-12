@@ -1,15 +1,15 @@
 module geoip
 
-go 1.27.4
+go 1.27.5
 
 require (
-	github.com/Loyalsoldier/geoip v0.0.0-20261201004536-d8218ba1f43d
+	github.com/Loyalsoldier/geoip v0.0.0-20261211151620-e1c7dda900c2
 	github.com/maxmind/mmdbwriter v1.2.0
 	github.com/oschwald/geoip2-golang/v2 v2.5.0
 	github.com/oschwald/maxminddb-golang/v2 v2.9.1
 	github.com/spf13/cobra v1.10.2
-	github.com/tailscale/hujson v0.0.0-20261128205455-cb690bbf4833
-	github.com/tidwall/gjson v1.20.7
+	github.com/tailscale/hujson v0.0.0-20261208193648-91791f591629
+	github.com/tidwall/gjson v1.21.3
 	go4.org/netipx v0.0.0-20260823151212-3075585bcbeb
 	google.golang.org/protobuf v1.36.12
 	gopkg.in/yaml.v2 v2.4.0
@@ -20,5 +20,5 @@ require (
 	github.com/spf13/pflag v1.1.0 // indirect
 	github.com/tidwall/match v1.2.0 // indirect
 	github.com/tidwall/pretty v1.3.1 // indirect
-	golang.org/x/sys v0.50.0 // indirect
+	golang.org/x/sys v0.51.0 // indirect
 )

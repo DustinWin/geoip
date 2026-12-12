@@ -3,11 +3,11 @@
 ① 重构上游项目 [Loyalsoldier/geoip](https://github.com/Loyalsoldier/geoip)，生成供下游项目 [DustinWin/ruleset_geodata](https://github.com/DustinWin/ruleset_geodata) 使用的 IP 数据源文件  
 ② 数据源文件为 [mihomo 内核](https://github.com/MetaCubeX/mihomo) rule-set 规则集文件（.list 格式），包含：`IP-ASN`、`IP-CIDR` 和 `IP-CIDR6` 规则类型，配置 `behavior: classical` 和 `format: text` 后可直接使用  
 ③ mihomo 内核 geodata 规则集文件，包括：geoip.dat、Country.mmdb、geoip.metadb 和 ASN.mmdb 等  
-④ [ShellCrash](https://github.com/juewuy/ShellCrash) 中 CN_IP 绕过内核所需文件，包括：cn_ipv4.txt 和 cn_ipv6.txt，适用于开启“过滤 CN_IP(4&6) 列表”的使用场景，分别用于替换 *"\${CRASHDIR}/cn_ip.txt"* 和 *"\${CRASHDIR}/cn_ipv6.txt"* 文件；源采用[苍狼山庄/IPNetDB/all_cn.txt](https://ispip.clang.cn/all_cn.txt) 和[苍狼山庄/IPNetDB/all_cn_ipv6.txt](https://ispip.clang.cn/all_cn_ipv6.txt) 组合
+④ [ShellCrash](https://github.com/juewuy/ShellCrash) 中 CN_IP 绕过内核所需文件，包括：cn_ipv4.txt 和 cn_ipv6.txt，适用于开启“过滤 CN_IP(4&6) 列表”的使用场景，分别用于替换 *"\${CRASHDIR}/cn_ip.txt"* 和 *"\${CRASHDIR}/cn_ipv6.txt"* 文件；源采用 [gaoyifan/china-operator-ip/china.txt](https://github.com/gaoyifan/china-operator-ip/blob/ip-lists/china.txt) 和[苍狼山庄/IPNetDB/all_cn.txt](https://ispip.clang.cn/all_cn.txt) 以及 [gaoyifan/china-operator-ip/china6.txt](https://github.com/gaoyifan/china-operator-ip/blob/ip-lists/china6.txt) 和[苍狼山庄/IPNetDB/all_cn_ipv6.txt](https://ispip.clang.cn/all_cn_ipv6.txt) 组合
 ## 2. 数据源
 ① 每天凌晨 2 点（北京时间 UTC+8）自动构建，根据 [Loyalsoldier/geoip](https://github.com/Loyalsoldier/geoip) 进行深度定制，可点击查看包含的 [IP 段列表](https://github.com/DustinWin/geoip/tree/ips)  
 ② `geoip,private,🔒 私有网络` & `privateip.list` 源采用 [DustinWin/geoip/config.json](https://github.com/DustinWin/geoip/blob/master/config.json) 中的 `input.type:private`  
-③ `geoip,cn,🀄️ 国内 IP` & `cnip.list` & `cn-asn.list` 源采用 [苍狼山庄/IPNetDB](https://ispip.clang.cn)、[gaoyifan/china-operator-ip](https://github.com/gaoyifan/china-operator-ip) 和 [missuo/ASN-China](https://github.com/missuo/ASN-China/blob/main/ASN.China.list) 组合  
+③ `geoip,cn,🀄️ 国内 IP` & `cnip.list` & `cn-asn.list` 源采用 [gaoyifan/china-operator-ip/china-rir46.txt](https://github.com/gaoyifan/china-operator-ip/blob/ip-lists/china-rir46.txt)、[苍狼山庄/IPNetDB/all_cn_ipv46.txt](https://ispip.clang.cn/all_cn_ipv46.txt) 和 [missuo/ASN-China](https://github.com/missuo/ASN-China/blob/main/ASN.China.list) 组合  
 ④ `geoip,telegram,📲 电报消息` & `telegramip.list` & `telegram-asn.list` 源采用 [GeoLite2-ASN-CSV/Telegram](https://dev.maxmind.com/geoip/geolite2-free-geolocation-data) 和 [Telegram IP 段](https://core.telegram.org/resources/cidr.txt)组合  
 ⑤ `geoip,netflix,🎥 奈飞视频` & `netflixip.list` & `netflix-asn.list` 源采用 [GeoLite2-ASN-CSV/Netflix](https://dev.maxmind.com/geoip/geolite2-free-geolocation-data)
 # 二、 文件下载
