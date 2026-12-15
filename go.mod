@@ -6,7 +6,7 @@ require (
 	github.com/Loyalsoldier/geoip v0.0.0-20261211151620-e1c7dda900c2
 	github.com/maxmind/mmdbwriter v1.2.0
 	github.com/oschwald/geoip2-golang/v2 v2.5.0
-	github.com/oschwald/maxminddb-golang/v2 v2.9.1
+	github.com/oschwald/maxminddb-golang/v2 v2.10.0
 	github.com/spf13/cobra v1.10.2
 	github.com/tailscale/hujson v0.0.0-20261208193648-91791f591629
 	github.com/tidwall/gjson v1.21.3
