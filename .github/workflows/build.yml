@@ -42,15 +42,7 @@ jobs:
         run: |
           echo "update_version=$(date -d '+8 hours' +%Y-%m-%d)" >> "${GITHUB_ENV}"
           echo "cn_asn=https://raw.githubusercontent.com/missuo/ASN-China/main/ASN.China.list" >> "${GITHUB_ENV}"
-          echo "cn1=https://ispip.clang.cn/all_cn.txt" >> "${GITHUB_ENV}"
-          echo "cn2=https://ispip.clang.cn/all_cn_ipv6.txt" >> "${GITHUB_ENV}"
         shell: bash
-
-      - name: Generate `cn_ip`
-        run: |
-          mkdir -p ./ips/
-          curl -fsSL ${cn1} > ./ips/cn_ipv4.txt
-          curl -fsSL ${cn2} > ./ips/cn_ipv6.txt
 
       - name: Get GeoLite2
         env:
@@ -99,7 +91,7 @@ jobs:
 
       - name: Move and generate files to branchs
         run: |
-          mkdir -p ./tmp/
+          mkdir -p ./tmp/ ./ips/
           mv -f ./output/Country*.mmdb ./mihomo-geodata/
           for file in $(ls ./output/clash/classical/ | sed 's/\..*//'); do
             cat "./output/clash/classical/${file}.txt" | perl -ne '/^\s*-\s+(.*)/ && print "$1\n"' > "./tmp/temp-${file}.list"
@@ -108,6 +100,10 @@ jobs:
 
           cat ./config.json | grep '\"netflix\":' | grep -o 'AS[0-9]\+' | sed 's/^/IP-ASN,/' | sort --ignore-case > ./ips/netflix-asn.list
           cat ./config.json | grep '\"telegram\":' | grep -o 'AS[0-9]\+' | sed 's/^/IP-ASN,/' | sort --ignore-case > ./ips/telegram-asn.list
+          cat ./ips/cnv4ip.list | awk -F ',' '{print $2}' > ./ips/cn_ipv4.txt
+          cat ./ips/cnv6ip.list | awk -F ',' '{print $2}' > ./ips/cn_ipv6.txt
+          rm -f ./ips/cnv4ip.list
+          rm -f ./ips/cnv6ip.list
           curl -fsSL "${cn_asn}" | perl -ne '/^(IP-ASN,\S*)/ && print "$1\n"' | sort --ignore-case > ./ips/cn-asn.list
 
           rm -rf ./tmp* ./output*
