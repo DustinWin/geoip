@@ -9,7 +9,7 @@ require (
 	github.com/oschwald/maxminddb-golang/v2 v2.10.0
 	github.com/spf13/cobra v1.10.2
 	github.com/tailscale/hujson v0.0.0-20261214173757-8cf2fc3ee7af
-	github.com/tidwall/gjson v1.21.3
+	github.com/tidwall/gjson v1.22.0
 	go4.org/netipx v0.0.0-20260823151212-3075585bcbeb
 	google.golang.org/protobuf v1.36.12
 	gopkg.in/yaml.v2 v2.4.0
