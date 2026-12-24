@@ -25,71 +25,71 @@
     <td rowspan="3" align="center"><a href="https://github.com/Loyalsoldier/geoip/tree/release/text">点此查看</a></td>
     <td><a href="https://github.com/DustinWin/geoip/releases/download/mihomo-geodata/geoip-all.dat">点此下载</a></td>
     <td><a href="https://cdn.jsdelivr.net/gh/DustinWin/geoip@mihomo-geodata/geoip-all.dat">点此下载</a></td>
-    <td><a href="https://ghfast.top/https://github.com/DustinWin/geoip/releases/download/mihomo-geodata/geoip-all.dat">点此下载</a></td>
+    <td><a href="https://gh-proxy.com/https://github.com/DustinWin/geoip/releases/download/mihomo-geodata/geoip-all.dat">点此下载</a></td>
   </tr>
   <tr>
     <td>Country-all.mmdb</td>
     <td><a href="https://github.com/DustinWin/geoip/releases/download/mihomo-geodata/Country-all.mmdb">点此下载</a></td>
     <td><a href="https://cdn.jsdelivr.net/gh/DustinWin/geoip@mihomo-geodata/Country-all.mmdb">点此下载</a></td>
-    <td><a href="https://ghfast.top/https://github.com/DustinWin/geoip/releases/download/mihomo-geodata/Country-all.mmdb">点此下载</a></td>
+    <td><a href="https://gh-proxy.com/https://github.com/DustinWin/geoip/releases/download/mihomo-geodata/Country-all.mmdb">点此下载</a></td>
   </tr>
   <tr>
     <td>geoip-all.metadb</td>
     <td><a href="https://github.com/DustinWin/geoip/releases/download/mihomo-geodata/geoip-all.metadb">点此下载</a></td>
     <td><a href="https://cdn.jsdelivr.net/gh/DustinWin/geoip@mihomo-geodata/geoip-all.metadb">点此下载</a></td>
-    <td><a href="https://ghfast.top/https://github.com/DustinWin/geoip/releases/download/mihomo-geodata/geoip-all.metadb">点此下载</a></td>
+    <td><a href="https://gh-proxy.com/https://github.com/DustinWin/geoip/releases/download/mihomo-geodata/geoip-all.metadb">点此下载</a></td>
   </tr>
   <tr>
     <td>Country-ASN-all.mmdb</td>
     <td><code>cloudflare</code></del>、<code>cloudfront</code>、<code>facebook</code>、<code>fastly</code>、<code>google</code>、<code>netflix</code>、<code>telegram</code> 和 <code>twitter</code>，具体可<a href="https://github.com/Loyalsoldier/geoip/blob/master/asn.csv">点此查看</a></td>
     <td><a href="https://github.com/DustinWin/geoip/releases/download/mihomo-geodata/Country-ASN-all.mmdb">点此下载</a></td>
     <td><a href="https://cdn.jsdelivr.net/gh/DustinWin/geoip@mihomo-geodata/Country-ASN-all.mmdb">点此下载</a></td>
-    <td><a href="https://ghfast.top/https://github.com/DustinWin/geoip/releases/download/mihomo-geodata/Country-ASN-all.mmdb">点此下载</a></td>
+    <td><a href="https://gh-proxy.com/https://github.com/DustinWin/geoip/releases/download/mihomo-geodata/Country-ASN-all.mmdb">点此下载</a></td>
   </tr>
   <tr>
     <td>geoip.dat</td>
     <td rowspan="3"><code>private</code>、<code>cn</code>、<code>telegram</code> 和 <code>netflix</code></td>
     <td><a href="https://github.com/DustinWin/geoip/releases/download/mihomo-geodata/geoip.dat">点此下载</a></td>
     <td><a href="https://cdn.jsdelivr.net/gh/DustinWin/geoip@mihomo-geodata/geoip.dat">点此下载</a></td>
-    <td><a href="https://ghfast.top/https://github.com/DustinWin/geoip/releases/download/mihomo-geodata/geoip.dat">点此下载</a></td>
+    <td><a href="https://gh-proxy.com/https://github.com/DustinWin/geoip/releases/download/mihomo-geodata/geoip.dat">点此下载</a></td>
   </tr>
   <tr>
     <td>Country.mmdb</td>
     <td><a href="https://github.com/DustinWin/geoip/releases/download/mihomo-geodata/Country.mmdb">点此下载</a></td>
     <td><a href="https://cdn.jsdelivr.net/gh/DustinWin/geoip@mihomo-geodata/Country.mmdb">点此下载</a></td>
-    <td><a href="https://ghfast.top/https://github.com/DustinWin/geoip/releases/download/mihomo-geodata/Country.mmdb">点此下载</a></td>
+    <td><a href="https://gh-proxy.com/https://github.com/DustinWin/geoip/releases/download/mihomo-geodata/Country.mmdb">点此下载</a></td>
   </tr>
   <tr>
     <td>geoip.metadb</td>
     <td><a href="https://github.com/DustinWin/geoip/releases/download/mihomo-geodata/geoip.metadb">点此下载</a></td>
     <td><a href="https://cdn.jsdelivr.net/gh/DustinWin/geoip@mihomo-geodata/geoip.metadb">点此下载</a></td>
-    <td><a href="https://ghfast.top/https://github.com/DustinWin/geoip/releases/download/mihomo-geodata/geoip.metadb">点此下载</a></td>
+    <td><a href="https://gh-proxy.com/https://github.com/DustinWin/geoip/releases/download/mihomo-geodata/geoip.metadb">点此下载</a></td>
   </tr>
   <tr>
     <td>geoip-lite.dat</td>
     <td rowspan="3"><code>private</code>、<code>cn</code>、<code>telegram</code> 和 <del><code>netflix</code></del></td>
     <td><a href="https://github.com/DustinWin/geoip/releases/download/mihomo-geodata/geoip-lite.dat">点此下载</a></td>
     <td><a href="https://cdn.jsdelivr.net/gh/DustinWin/geoip@mihomo-geodata/geoip-lite.dat">点此下载</a></td>
-    <td><a href="https://ghfast.top/https://github.com/DustinWin/geoip/releases/download/mihomo-geodata/geoip-lite.dat">点此下载</a></td>
+    <td><a href="https://gh-proxy.com/https://github.com/DustinWin/geoip/releases/download/mihomo-geodata/geoip-lite.dat">点此下载</a></td>
   </tr>
   <tr>
     <td>Country-lite.mmdb</td>
     <td><a href="https://github.com/DustinWin/geoip/releases/download/mihomo-geodata/Country-lite.mmdb">点此下载</a></td>
     <td><a href="https://cdn.jsdelivr.net/gh/DustinWin/geoip@mihomo-geodata/Country-lite.mmdb">点此下载</a></td>
-    <td><a href="https://ghfast.top/https://github.com/DustinWin/geoip/releases/download/mihomo-geodata/Country-lite.mmdb">点此下载</a></td>
+    <td><a href="https://gh-proxy.com/https://github.com/DustinWin/geoip/releases/download/mihomo-geodata/Country-lite.mmdb">点此下载</a></td>
   </tr>
   <tr>
     <td>geoip-lite.metadb</td>
     <td><a href="https://github.com/DustinWin/geoip/releases/download/mihomo-geodata/geoip-lite.metadb">点此下载</a></td>
     <td><a href="https://cdn.jsdelivr.net/gh/DustinWin/geoip@mihomo-geodata/geoip-lite.metadb">点此下载</a></td>
-    <td><a href="https://ghfast.top/https://github.com/DustinWin/geoip/releases/download/mihomo-geodata/geoip-lite.metadb">点此下载</a></td>
+    <td><a href="https://gh-proxy.com/https://github.com/DustinWin/geoip/releases/download/mihomo-geodata/geoip-lite.metadb">点此下载</a></td>
   </tr>
   <tr>
     <td>Country-ASN.mmdb</td>
     <td><code>telegram</code> 和 <code>netflix</code>，具体可<a href="https://github.com/DustinWin/geoip/blob/master/asn.csv">点此查看</a></td>
     <td><a href="https://github.com/DustinWin/geoip/releases/download/mihomo-geodata/Country-ASN.mmdb">点此下载</a></td>
     <td><a href="https://cdn.jsdelivr.net/gh/DustinWin/geoip@mihomo-geodata/Country-ASN.mmdb">点此下载</a></td>
-    <td><a href="https://ghfast.top/https://github.com/DustinWin/geoip/releases/download/mihomo-geodata/Country-ASN.mmdb">点此下载</a></td>
+    <td><a href="https://gh-proxy.com/https://github.com/DustinWin/geoip/releases/download/mihomo-geodata/Country-ASN.mmdb">点此下载</a></td>
   </tr>
 </table>
 
