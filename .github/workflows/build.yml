@@ -72,6 +72,7 @@ jobs:
           curl -fsS -o ./output/geoip-all.dat -L https://raw.githubusercontent.com/Loyalsoldier/geoip/release/geoip.dat
           curl -fsS -o ./output/Country-all.mmdb -L https://raw.githubusercontent.com/Loyalsoldier/geoip/release/Country.mmdb
           curl -fsS -o ./output/Country-ASN-all.mmdb -L https://raw.githubusercontent.com/Loyalsoldier/geoip/release/Country-asn.mmdb
+          curl -fsS -o ./output/GeoLite2-ASN.mmdb -L https://raw.githubusercontent.com/Loyalsoldier/geoip/release/GeoLite2-ASN.mmdb
 
       - name: Build metadb files
         run: |
@@ -92,7 +93,7 @@ jobs:
       - name: Move and generate files to branchs
         run: |
           mkdir -p ./tmp/ ./ips/
-          mv -f ./output/Country*.mmdb ./mihomo-geodata/
+          mv -f ./output/*.mmdb ./mihomo-geodata/
           for file in $(ls ./output/clash/classical/ | sed 's/\..*//'); do
             cat "./output/clash/classical/${file}.txt" | perl -ne '/^\s*-\s+(.*)/ && print "$1\n"' > "./tmp/temp-${file}.list"
             sort --ignore-case "./tmp/temp-${file}.list" > "./ips/${file}ip.list"

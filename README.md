@@ -41,10 +41,17 @@
   </tr>
   <tr>
     <td>Country-ASN-all.mmdb</td>
-    <td><code>cloudflare</code></del>、<code>cloudfront</code>、<code>facebook</code>、<code>fastly</code>、<code>google</code>、<code>netflix</code>、<code>telegram</code> 和 <code>twitter</code>，具体可<a href="https://github.com/Loyalsoldier/geoip/blob/master/asn.csv">点此查看</a></td>
+    <td><code>cloudflare</code></del>、<code>cloudfront</code>、<code>facebook</code>、<code>fastly</code>、<code>google</code>、<code>netflix</code>、<code>telegram</code>、<code>twitter</code> 和 <code>tor</code></td>
     <td><a href="https://github.com/DustinWin/geoip/releases/download/mihomo-geodata/Country-ASN-all.mmdb">点此下载</a></td>
     <td><a href="https://cdn.jsdelivr.net/gh/DustinWin/geoip@mihomo-geodata/Country-ASN-all.mmdb">点此下载</a></td>
     <td><a href="https://gh-proxy.com/https://github.com/DustinWin/geoip/releases/download/mihomo-geodata/Country-ASN-all.mmdb">点此下载</a></td>
+  </tr>
+  <tr>
+    <td>GeoLite2-ASN.mmdb</td>
+    <td align="center"><a href="https://github.com/Loyalsoldier/geoip/blob/release/GeoLite2-ASN-CSV.zip">点此查看</a></td>
+    <td><a href="https://github.com/DustinWin/geoip/releases/download/mihomo-geodata/GeoLite2-ASN.mmdb">点此下载</a></td>
+    <td><a href="https://cdn.jsdelivr.net/gh/DustinWin/geoip@mihomo-geodata/GeoLite2-ASN.mmdb">点此下载</a></td>
+    <td><a href="https://gh-proxy.com/https://github.com/DustinWin/geoip/releases/download/mihomo-geodata/GeoLite2-ASN.mmdb">点此下载</a></td>
   </tr>
   <tr>
     <td>geoip.dat</td>
@@ -100,7 +107,7 @@
 curl -fo "${CRASHDIR}/GeoIP.dat" -L https://cdn.jsdelivr.net/gh/DustinWin/geoip@mihomo-geodata/geoip.dat
 curl -fo "${CRASHDIR}/Country.mmdb" -L https://cdn.jsdelivr.net/gh/DustinWin/geoip@mihomo-geodata/Country.mmdb
 curl -fo "${CRASHDIR}/geoip.metadb" -L https://cdn.jsdelivr.net/gh/DustinWin/geoip@mihomo-geodata/geoip.metadb
-curl -fo "${CRASHDIR}/ASN.mmdb" -L https://cdn.jsdelivr.net/gh/DustinWin/geoip@mihomo-geodata/Country-ASN.mmdb
+curl -fo "${CRASHDIR}/ASN.mmdb" -L https://cdn.jsdelivr.net/gh/DustinWin/geoip@mihomo-geodata/GeoLite2-ASN.mmdb
 "${CRASHDIR}/start.sh" restart
 ```
 ## 2. 导入 Windows 端（以 [Clash Verge](https://github.com/clash-verge-rev/clash-verge-rev) 导入 geoip.dat、Country.mmdb、geoip.metadb 和 ASN.mmdb 为例）
@@ -112,6 +119,18 @@ taskkill /f /t /im clash-meta*
 curl -fo "%APPDATA%\io.github.clash-verge-rev.clash-verge-rev\geoip.dat" -L https://cdn.jsdelivr.net/gh/DustinWin/geoip@mihomo-geodata/geoip.dat
 curl -fo "%APPDATA%\io.github.clash-verge-rev.clash-verge-rev\Country.mmdb" -L https://cdn.jsdelivr.net/gh/DustinWin/geoip@mihomo-geodata/Country.mmdb
 curl -fo "%APPDATA%\io.github.clash-verge-rev.clash-verge-rev\geoip.metadb" -L https://cdn.jsdelivr.net/gh/DustinWin/geoip@mihomo-geodata/geoip.metadb
-curl -fo "%APPDATA%\io.github.clash-verge-rev.clash-verge-rev\ASN.mmdb" -L https://cdn.jsdelivr.net/gh/DustinWin/geoip@mihomo-geodata/Country-ASN.mmdb
+curl -fo "%APPDATA%\io.github.clash-verge-rev.clash-verge-rev\ASN.mmdb" -L https://cdn.jsdelivr.net/gh/DustinWin/geoip@mihomo-geodata/GeoLite2-ASN.mmdb
 pause
+```
+## 四、 文件使用（以 mihomo 内核为例）
+- 注：以下只是节选，请酌情套用
+
+```yaml
+geodata-mode: true
+geo-auto-update: true
+geo-update-interval: 24
+geox-url:
+  geoip: "https://cdn.jsdelivr.net/gh/DustinWin/geoip@mihomo-geodata/geoip.dat"
+  mmdb: "https://cdn.jsdelivr.net/gh/DustinWin/geoip@mihomo-geodata/Country.mmdb"
+  asn: "https://cdn.jsdelivr.net/gh/DustinWin/geoip@mihomo-geodata/GeoLite2-ASN.mmdb"
 ```
